@@ -1,0 +1,3 @@
+# Coolify / Nixpacks: match Vite 8 + @vitejs/plugin-react engine requirement
+[variables]
+NIXPACKS_NODE_VERSION = "22.12.0"
